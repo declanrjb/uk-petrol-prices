@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Times Fuel API Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="web/styles.css">
+    <link rel="shortcut icon" type="image/x-icon" href="web/magnifying-glass.ico">
+    <script src="https://kit.fontawesome.com/bb1d08a9b2.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://d3js.org/d3.v4.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/holtzy/D3-graph-gallery@master/LIB/d3-scale-radial.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollama/3.2.0/scrollama.min.js"></script>
+</head>
+<body>
+    <section id="scrolly-images">
+        <div class="viz-wrapper sticky-thing">
+            <div id="week-clock" week="0"></div>
+            <div class="price-label">
+            <div class="price-sticky">
+                    <div class="price-per-liter"><span id="price-fill">147.9</span>p</div>
+                    <div class="week-counter"><span id="month">January</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="step" id="step1" week="9" style="margin-top: 408px;">
+            <div class="popup-wrapper">
+                <div class="timeline-date">February 28, 2026</div>
+                <p>The U.S. and Israel launch a blistering series of military attacks on Iran, disrupting oil shipments through the Straight of Hormuz.</p>
+            </div>
+        </div>
+        <div class="step" id="step2" week="24" style="margin-top: 400px;">
+            <div class="popup-wrapper">
+                <div class="timeline-date">April 12, 2026</div>
+                <p>The U.S. blockades the Strait of Hormuz, further restricting global oil supplies.</p>
+            </div>
+        </div>
+        <div class="step" id="step3" week="27" style="margin-top: 700px;">
+            <div class="popup-wrapper">
+                <div class="timeline-date">June 14, 2026</div>
+                <p>U.S. President Donald Trump and Iranian president Masoud Pezeshkian sign a "memorandum of understanding" to end the war, briefly ending hostilities.</p>
+            </div>
+        </div>
+        <div class="step" id="step4" week="40" style="margin-top: 143px;">
+            <div class="popup-wrapper">
+                <div class="timeline-date">July 8, 2026</div>
+                <p>Hostilities reignite following Iranian attacks on commercial vessels in the Strait of Hormuz.</p>
+            </div>
+        </div>
+        <div class="step" id="step4" week="40" style="margin-top: 750px;">
+            <div class="popup-wrapper">
+                <div class="timeline-date">September 1, 2026</div>
+                <p>Oil tankers Sidr and Senegal Prosperity report strikes from unknown projectiles while transitting the Strait of Hormuz. Oil prices exceed 70pp-per-barrel as the U.S. and Iran escalate hostilities.</p>
+            </div>
+        </div>
+        <div class="step" id="step5" week="40" style="margin-top: 420px;">
+            <div class="popup-wrapper">
+                <div class="timeline-date">October 1, 2026</div>
+                <p>E10 hits its highest price at the pump since the start of the year.</p>
+            </div>
+        </div>
+        <div class="step" id="step6" week="40" style="margin-top: 510px; visibility: hidden;">
+            <div class="popup-wrapper">
+            </div>
+        </div>
+    </section>
+</body>
+<footer>
+    <script src="web/script.js"></script>
+</footer>

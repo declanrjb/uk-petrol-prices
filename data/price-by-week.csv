@@ -1,0 +1,372 @@
+"date","mean_price","month","nice_date","color"
+1,163.899993896484,"January","Jan 1, 2026","lightgrey"
+2,0,NA,NA,NA
+3,0,NA,NA,NA
+4,0,NA,NA,NA
+5,0,NA,NA,NA
+6,0,NA,NA,NA
+7,0,NA,NA,NA
+8,0,NA,NA,NA
+9,0,NA,NA,NA
+10,0,NA,NA,NA
+11,0,NA,NA,NA
+12,0,NA,NA,NA
+13,142.899993896484,"January","Jan 13, 2026","lightgrey"
+14,0,NA,NA,NA
+15,0,NA,NA,NA
+16,130.899993896484,"January","Jan 16, 2026","lightgrey"
+17,0,NA,NA,NA
+18,149.899993896484,"January","Jan 18, 2026","lightgrey"
+19,0,NA,NA,NA
+20,136,"January","Jan 20, 2026","lightgrey"
+21,0,NA,NA,NA
+22,157.899993896484,"January","Jan 22, 2026","lightgrey"
+23,139.233327229817,"January","Jan 23, 2026","lightgrey"
+24,108.859996944666,"January","Jan 24, 2026","lightgrey"
+25,127.900001525879,"January","Jan 25, 2026","lightgrey"
+26,133.399993896484,"January","Jan 26, 2026","lightgrey"
+27,133.570224721195,"January","Jan 27, 2026","lightgrey"
+28,133.972553696743,"January","Jan 28, 2026","lightgrey"
+29,131.298932961538,"January","Jan 29, 2026","lightgrey"
+30,133.034372750054,"January","Jan 30, 2026","lightgrey"
+31,131.773763826239,"January","Jan 31, 2026","lightgrey"
+32,131.233327229817,"February","Feb 1, 2026","lightgrey"
+33,132.540545195553,"February","Feb 2, 2026","lightgrey"
+34,132.545400389957,"February","Feb 3, 2026","lightgrey"
+35,132.421560260558,"February","Feb 4, 2026","lightgrey"
+36,132.558732903124,"February","Feb 5, 2026","lightgrey"
+37,132.066851631717,"February","Feb 6, 2026","lightgrey"
+38,131.981846158612,"February","Feb 7, 2026","lightgrey"
+39,132.030452443033,"February","Feb 8, 2026","lightgrey"
+40,131.968130171705,"February","Feb 9, 2026","lightgrey"
+41,132.016406710102,"February","Feb 10, 2026","lightgrey"
+42,132.225333022335,"February","Feb 11, 2026","lightgrey"
+43,133.056767334512,"February","Feb 12, 2026","lightgrey"
+44,135.633985261815,"February","Feb 13, 2026","lightgrey"
+45,132.829560653023,"February","Feb 14, 2026","lightgrey"
+46,135.433328067555,"February","Feb 15, 2026","lightgrey"
+47,133.991145074895,"February","Feb 16, 2026","lightgrey"
+48,134.688862943914,"February","Feb 17, 2026","lightgrey"
+49,134.225071268344,"February","Feb 18, 2026","lightgrey"
+50,136.016924209032,"February","Feb 19, 2026","lightgrey"
+51,132.664519989092,"February","Feb 20, 2026","lightgrey"
+52,132.657735656993,"February","Feb 21, 2026","lightgrey"
+53,132.349995101707,"February","Feb 22, 2026","lightgrey"
+54,133.941717198353,"February","Feb 23, 2026","lightgrey"
+55,132.440209662307,"February","Feb 24, 2026","lightgrey"
+56,134.027027166182,"February","Feb 25, 2026","lightgrey"
+57,132.956323253067,"February","Feb 26, 2026","lightgrey"
+58,133.619078560943,"February","Feb 27, 2026","lightgrey"
+59,134.038478617765,"February","Feb 28, 2026","lightgrey"
+59,180,"February","Feb 28, 2026","black"
+60,136.407622402154,"March","Mar 1, 2026","lightgrey"
+61,133.231871961574,"March","Mar 2, 2026","lightgrey"
+62,134.645653694005,"March","Mar 3, 2026","lightgrey"
+63,136.01449229987,"March","Mar 4, 2026","lightgrey"
+64,136.497502070889,"March","Mar 5, 2026","lightgrey"
+65,138.49925919171,"March","Mar 6, 2026","lightgrey"
+66,137.938119021329,"March","Mar 7, 2026","lightgrey"
+67,138.737361349118,"March","Mar 8, 2026","lightgrey"
+68,139.514569997192,"March","Mar 9, 2026","lightgrey"
+69,140.35921402787,"March","Mar 10, 2026","lightgrey"
+70,140.776166636253,"March","Mar 11, 2026","lightgrey"
+71,142.387509714446,"March","Mar 12, 2026","lightgrey"
+72,141.317020856256,"March","Mar 13, 2026","lightgrey"
+73,142.249323908829,"March","Mar 14, 2026","lightgrey"
+74,144.82268829716,"March","Mar 15, 2026","lightgrey"
+75,143.556677046792,"March","Mar 16, 2026","lightgrey"
+76,145.014270451732,"March","Mar 17, 2026","lightgrey"
+77,144.98656111159,"March","Mar 18, 2026","lightgrey"
+78,145.03850454614,"March","Mar 19, 2026","lightgrey"
+79,146.146153241847,"March","Mar 20, 2026","lightgrey"
+80,145.947773669895,"March","Mar 21, 2026","lightgrey"
+81,147.705776373174,"March","Mar 22, 2026","lightgrey"
+82,149.403550785542,"March","Mar 23, 2026","lightgrey"
+83,149.399564089855,"March","Mar 24, 2026","lightgrey"
+84,148.974805122314,"March","Mar 25, 2026","lightgrey"
+85,151.695900592287,"March","Mar 26, 2026","lightgrey"
+86,152.087836747375,"March","Mar 27, 2026","lightgrey"
+87,149.106051578082,"March","Mar 28, 2026","lightgrey"
+88,150.381303565136,"March","Mar 29, 2026","lightgrey"
+89,152.566305564326,"March","Mar 30, 2026","lightgrey"
+90,153.165063799132,"March","Mar 31, 2026","lightgrey"
+91,154.559728580148,"April","Apr 1, 2026","lightgrey"
+92,155.141720351544,"April","Apr 2, 2026","lightgrey"
+93,156.106111433333,"April","Apr 3, 2026","lightgrey"
+94,156.474250359056,"April","Apr 4, 2026","lightgrey"
+95,159.08066676753,"April","Apr 5, 2026","lightgrey"
+96,158.44392296075,"April","Apr 6, 2026","lightgrey"
+97,158.637380338559,"April","Apr 7, 2026","lightgrey"
+98,159.814159088987,"April","Apr 8, 2026","lightgrey"
+99,158.695904292818,"April","Apr 9, 2026","lightgrey"
+100,158.290020048309,"April","Apr 10, 2026","lightgrey"
+101,158.430253350425,"April","Apr 11, 2026","lightgrey"
+102,159.185464060204,"April","Apr 12, 2026","lightgrey"
+102,180,"April","Apr 12, 2026","black"
+103,157.608965334685,"April","Apr 13, 2026","lightgrey"
+104,157.653180641677,"April","Apr 14, 2026","lightgrey"
+105,158.430679387459,"April","Apr 15, 2026","lightgrey"
+106,156.959084963557,"April","Apr 16, 2026","lightgrey"
+107,157.86569404602,"April","Apr 17, 2026","lightgrey"
+108,158.58144273522,"April","Apr 18, 2026","lightgrey"
+109,157.187749084161,"April","Apr 19, 2026","lightgrey"
+110,155.838597987508,"April","Apr 20, 2026","lightgrey"
+111,155.801462525959,"April","Apr 21, 2026","lightgrey"
+112,157.053403122256,"April","Apr 22, 2026","lightgrey"
+113,157.386271709071,"April","Apr 23, 2026","lightgrey"
+114,155.979378692497,"April","Apr 24, 2026","lightgrey"
+115,157.57867441968,"April","Apr 25, 2026","lightgrey"
+116,157.766340182377,"April","Apr 26, 2026","lightgrey"
+117,157.09014699826,"April","Apr 27, 2026","lightgrey"
+118,158.655701751471,"April","Apr 28, 2026","lightgrey"
+119,156.419698017159,"April","Apr 29, 2026","lightgrey"
+120,157.688704744124,"April","Apr 30, 2026","lightgrey"
+121,158.927132424318,"May","May 1, 2026","lightgrey"
+122,156.785158890944,"May","May 2, 2026","lightgrey"
+123,158.025919878924,"May","May 3, 2026","lightgrey"
+124,157.462447552876,"May","May 4, 2026","lightgrey"
+125,157.969409171085,"May","May 5, 2026","lightgrey"
+126,157.878277956429,"May","May 6, 2026","lightgrey"
+127,159.169381285687,"May","May 7, 2026","lightgrey"
+128,158.20814443502,"May","May 8, 2026","lightgrey"
+129,157.370582243975,"May","May 9, 2026","lightgrey"
+130,153.893198045712,"May","May 10, 2026","lightgrey"
+131,158.486151403772,"May","May 11, 2026","lightgrey"
+132,158.142964433545,"May","May 12, 2026","lightgrey"
+133,158.309277695473,"May","May 13, 2026","lightgrey"
+134,157.421424435162,"May","May 14, 2026","lightgrey"
+135,159.97070110077,"May","May 15, 2026","lightgrey"
+136,158.524772779076,"May","May 16, 2026","lightgrey"
+137,158.364078682913,"May","May 17, 2026","lightgrey"
+138,158.658655874259,"May","May 18, 2026","lightgrey"
+139,159.206353874685,"May","May 19, 2026","lightgrey"
+140,159.074412873747,"May","May 20, 2026","lightgrey"
+141,161.081014722699,"May","May 21, 2026","lightgrey"
+142,158.91837467903,"May","May 22, 2026","lightgrey"
+143,160.516380822959,"May","May 23, 2026","lightgrey"
+144,159.203290834531,"May","May 24, 2026","lightgrey"
+145,158.852051685376,"May","May 25, 2026","lightgrey"
+146,159.210828670398,"May","May 26, 2026","lightgrey"
+147,159.095263153202,"May","May 27, 2026","lightgrey"
+148,159.227830715511,"May","May 28, 2026","lightgrey"
+149,157.523084703664,"May","May 29, 2026","lightgrey"
+150,158.474877858716,"May","May 30, 2026","lightgrey"
+151,157.20475609189,"May","May 31, 2026","lightgrey"
+152,157.896711310955,"June","Jun 1, 2026","lightgrey"
+153,157.733122348366,"June","Jun 2, 2026","lightgrey"
+154,157.199165315522,"June","Jun 3, 2026","lightgrey"
+155,158.505546197925,"June","Jun 4, 2026","lightgrey"
+156,156.641366108448,"June","Jun 5, 2026","lightgrey"
+157,156.512621986988,"June","Jun 6, 2026","lightgrey"
+158,154.958668300083,"June","Jun 7, 2026","lightgrey"
+159,157.512392794153,"June","Jun 8, 2026","lightgrey"
+160,155.818742609346,"June","Jun 9, 2026","lightgrey"
+161,156.277552389748,"June","Jun 10, 2026","lightgrey"
+162,155.61343188996,"June","Jun 11, 2026","lightgrey"
+163,154.879537089851,"June","Jun 12, 2026","lightgrey"
+164,155.073486392327,"June","Jun 13, 2026","lightgrey"
+165,155.479719076779,"June","Jun 14, 2026","lightgrey"
+165,180,"June","Jun 14, 2026","black"
+166,154.124952164527,"June","Jun 15, 2026","lightgrey"
+167,154.269669584695,"June","Jun 16, 2026","lightgrey"
+168,153.245864051524,"June","Jun 17, 2026","lightgrey"
+169,153.457513282717,"June","Jun 18, 2026","lightgrey"
+170,152.459604712134,"June","Jun 19, 2026","lightgrey"
+171,151.769368050667,"June","Jun 20, 2026","lightgrey"
+172,152.649099013384,"June","Jun 21, 2026","lightgrey"
+173,151.991446085146,"June","Jun 22, 2026","lightgrey"
+174,152.139804444929,"June","Jun 23, 2026","lightgrey"
+175,151.289277803575,"June","Jun 24, 2026","lightgrey"
+176,151.69512854465,"June","Jun 25, 2026","lightgrey"
+177,150.067667672293,"June","Jun 26, 2026","lightgrey"
+178,151.233043093162,"June","Jun 27, 2026","lightgrey"
+179,150.71282861067,"June","Jun 28, 2026","lightgrey"
+180,150.122138361403,"June","Jun 29, 2026","lightgrey"
+181,150.593214115278,"June","Jun 30, 2026","lightgrey"
+182,150.11823444612,"July","Jul 1, 2026","lightgrey"
+183,148.903330897219,"July","Jul 2, 2026","lightgrey"
+184,149.55435864155,"July","Jul 3, 2026","lightgrey"
+185,150.595035395346,"July","Jul 4, 2026","lightgrey"
+186,149.625836661692,"July","Jul 5, 2026","lightgrey"
+187,151.379074330583,"July","Jul 6, 2026","lightgrey"
+188,150.913719502837,"July","Jul 7, 2026","lightgrey"
+189,150.201900515234,"July","Jul 8, 2026","lightgrey"
+189,180,"July","Jul 8, 2026","black"
+190,152.347687486289,"July","Jul 9, 2026","lightgrey"
+191,153.142418387886,"July","Jul 10, 2026","lightgrey"
+192,151.044264204046,"July","Jul 11, 2026","lightgrey"
+193,150.996445637364,"July","Jul 12, 2026","lightgrey"
+194,151.01036608388,"July","Jul 13, 2026","lightgrey"
+195,152.609546455313,"July","Jul 14, 2026","lightgrey"
+196,152.272664149912,"July","Jul 15, 2026","lightgrey"
+197,152.961547253771,"July","Jul 16, 2026","lightgrey"
+198,153.524890391719,"July","Jul 17, 2026","lightgrey"
+199,153.051733451511,"July","Jul 18, 2026","lightgrey"
+200,155.53804965549,"July","Jul 19, 2026","lightgrey"
+201,155.114425141613,"July","Jul 20, 2026","lightgrey"
+202,155.717461498967,"July","Jul 21, 2026","lightgrey"
+203,156.51497553429,"July","Jul 22, 2026","lightgrey"
+204,156.993549449359,"July","Jul 23, 2026","lightgrey"
+205,158.087427341202,"July","Jul 24, 2026","lightgrey"
+206,158.512180296033,"July","Jul 25, 2026","lightgrey"
+207,157.865282962196,"July","Jul 26, 2026","lightgrey"
+208,159.420461672991,"July","Jul 27, 2026","lightgrey"
+209,158.676590123212,"July","Jul 28, 2026","lightgrey"
+210,160.310492484398,"July","Jul 29, 2026","lightgrey"
+211,161.119192688854,"July","Jul 30, 2026","lightgrey"
+212,160.91211520989,"July","Jul 31, 2026","lightgrey"
+213,160.595776506057,"August","Aug 1, 2026","lightgrey"
+214,162.074046837754,"August","Aug 2, 2026","lightgrey"
+215,161.31237272126,"August","Aug 3, 2026","lightgrey"
+216,161.973568732252,"August","Aug 4, 2026","lightgrey"
+217,161.973133654927,"August","Aug 5, 2026","lightgrey"
+218,161.220900927319,"August","Aug 6, 2026","lightgrey"
+219,162.297903138333,"August","Aug 7, 2026","lightgrey"
+220,161.60691248096,"August","Aug 8, 2026","lightgrey"
+221,161.010061174431,"August","Aug 9, 2026","lightgrey"
+222,160.925638060019,"August","Aug 10, 2026","lightgrey"
+223,161.753558767094,"August","Aug 11, 2026","lightgrey"
+224,160.093881469535,"August","Aug 12, 2026","lightgrey"
+225,159.572965916613,"August","Aug 13, 2026","lightgrey"
+226,161.377044931255,"August","Aug 14, 2026","lightgrey"
+227,161.25157899884,"August","Aug 15, 2026","lightgrey"
+228,160.611532749273,"August","Aug 16, 2026","lightgrey"
+229,161.088644017241,"August","Aug 17, 2026","lightgrey"
+230,160.15341182851,"August","Aug 18, 2026","lightgrey"
+231,162.33937677454,"August","Aug 19, 2026","lightgrey"
+232,162.714754149472,"August","Aug 20, 2026","lightgrey"
+233,163.600853878162,"August","Aug 21, 2026","lightgrey"
+234,162.127820089589,"August","Aug 22, 2026","lightgrey"
+235,159.985194498698,"August","Aug 23, 2026","lightgrey"
+236,164.406748171775,"August","Aug 24, 2026","lightgrey"
+237,161.685869146503,"August","Aug 25, 2026","lightgrey"
+238,161.338305416486,"August","Aug 26, 2026","lightgrey"
+239,162.692494277954,"August","Aug 27, 2026","lightgrey"
+240,164.964157833581,"August","Aug 28, 2026","lightgrey"
+241,162.54759229635,"August","Aug 29, 2026","lightgrey"
+242,163.111200924577,"August","Aug 30, 2026","lightgrey"
+243,162.087409142734,"August","Aug 31, 2026","lightgrey"
+244,162.258716572772,"September","Sep 1, 2026","lightgrey"
+244,180,"September","Sep 1, 2026","black"
+245,162.128979099508,"September","Sep 2, 2026","lightgrey"
+246,165.65070430708,"September","Sep 3, 2026","lightgrey"
+247,164.696009695101,"September","Sep 4, 2026","lightgrey"
+248,165.430584511162,"September","Sep 5, 2026","lightgrey"
+249,167.65336918947,"September","Sep 6, 2026","lightgrey"
+250,168.027879950829,"September","Sep 7, 2026","lightgrey"
+251,168.116147298948,"September","Sep 8, 2026","lightgrey"
+252,167.470878435998,"September","Sep 9, 2026","lightgrey"
+253,170.043229566941,"September","Sep 10, 2026","lightgrey"
+254,168.952694480727,"September","Sep 11, 2026","lightgrey"
+255,169.468652319838,"September","Sep 12, 2026","lightgrey"
+256,170.071662966944,"September","Sep 13, 2026","lightgrey"
+257,171.001450215264,"September","Sep 14, 2026","lightgrey"
+258,172.014770899681,"September","Sep 15, 2026","lightgrey"
+259,172.648661734942,"September","Sep 16, 2026","lightgrey"
+260,172.754807971343,"September","Sep 17, 2026","lightgrey"
+261,172.783009769479,"September","Sep 18, 2026","lightgrey"
+262,170.904239971984,"September","Sep 19, 2026","lightgrey"
+263,171.676259385353,"September","Sep 20, 2026","lightgrey"
+264,172.896955573824,"September","Sep 21, 2026","lightgrey"
+265,173.343944860387,"September","Sep 22, 2026","lightgrey"
+266,173.096125998948,"September","Sep 23, 2026","lightgrey"
+267,173.657891885158,"September","Sep 24, 2026","lightgrey"
+268,174.346200482854,"September","Sep 25, 2026","lightgrey"
+269,173.717069541624,"September","Sep 26, 2026","lightgrey"
+270,173.750080352414,"September","Sep 27, 2026","lightgrey"
+271,173.922288957336,"September","Sep 28, 2026","lightgrey"
+272,174.694933948549,"September","Sep 29, 2026","lightgrey"
+273,175.779566567754,"September","Sep 30, 2026","lightgrey"
+274,174.207149672806,"October","Oct 1, 2026","lightgrey"
+274,180,"October","Oct 1, 2026","black"
+275,0,NA,NA,NA
+276,0,NA,NA,NA
+277,0,NA,NA,NA
+278,0,NA,NA,NA
+279,0,NA,NA,NA
+280,0,NA,NA,NA
+281,0,NA,NA,NA
+282,0,NA,NA,NA
+283,0,NA,NA,NA
+284,0,NA,NA,NA
+285,0,NA,NA,NA
+286,0,NA,NA,NA
+287,0,NA,NA,NA
+288,0,NA,NA,NA
+289,0,NA,NA,NA
+290,0,NA,NA,NA
+291,0,NA,NA,NA
+292,0,NA,NA,NA
+293,0,NA,NA,NA
+294,0,NA,NA,NA
+295,0,NA,NA,NA
+296,0,NA,NA,NA
+297,0,NA,NA,NA
+298,0,NA,NA,NA
+299,0,NA,NA,NA
+300,0,NA,NA,NA
+301,0,NA,NA,NA
+302,0,NA,NA,NA
+303,0,NA,NA,NA
+304,0,NA,NA,NA
+305,0,NA,NA,NA
+306,0,NA,NA,NA
+307,0,NA,NA,NA
+308,0,NA,NA,NA
+309,0,NA,NA,NA
+310,0,NA,NA,NA
+311,0,NA,NA,NA
+312,0,NA,NA,NA
+313,0,NA,NA,NA
+314,0,NA,NA,NA
+315,0,NA,NA,NA
+316,0,NA,NA,NA
+317,0,NA,NA,NA
+318,0,NA,NA,NA
+319,0,NA,NA,NA
+320,0,NA,NA,NA
+321,0,NA,NA,NA
+322,0,NA,NA,NA
+323,0,NA,NA,NA
+324,0,NA,NA,NA
+325,0,NA,NA,NA
+326,0,NA,NA,NA
+327,0,NA,NA,NA
+328,0,NA,NA,NA
+329,0,NA,NA,NA
+330,0,NA,NA,NA
+331,0,NA,NA,NA
+332,0,NA,NA,NA
+333,0,NA,NA,NA
+334,0,NA,NA,NA
+335,0,NA,NA,NA
+336,0,NA,NA,NA
+337,0,NA,NA,NA
+338,0,NA,NA,NA
+339,0,NA,NA,NA
+340,0,NA,NA,NA
+341,0,NA,NA,NA
+342,0,NA,NA,NA
+343,0,NA,NA,NA
+344,0,NA,NA,NA
+345,0,NA,NA,NA
+346,0,NA,NA,NA
+347,0,NA,NA,NA
+348,0,NA,NA,NA
+349,0,NA,NA,NA
+350,0,NA,NA,NA
+351,0,NA,NA,NA
+352,0,NA,NA,NA
+353,0,NA,NA,NA
+354,0,NA,NA,NA
+355,0,NA,NA,NA
+356,0,NA,NA,NA
+357,0,NA,NA,NA
+358,0,NA,NA,NA
+359,0,NA,NA,NA
+360,0,NA,NA,NA
+361,0,NA,NA,NA
+362,0,NA,NA,NA
+363,0,NA,NA,NA
+364,0,NA,NA,NA
+365,0,NA,NA,NA
