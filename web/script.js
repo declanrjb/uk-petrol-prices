@@ -103,7 +103,7 @@ $(function() {
             if (svgs.length > 1) {
                 svgs[0].remove()
             }
-        }, 2);
+        }, 50);
 
     }
 
